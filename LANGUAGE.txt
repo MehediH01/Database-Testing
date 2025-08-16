@@ -1,0 +1,21 @@
+CREATE DATABASE test_db;
+
+
+CREATE TABLE users (
+    id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    first_name VARCHAR(50),    
+    last_name VARCHAR(50),
+    username VARCHAR(50),    
+    email VARCHAR(50) NOT NULL
+);
+
+column and row create:
+DESC users;
+
+
+data insert: - 
+
+INSERT INTO users(first_name, last_name, username, email) VALUES("abd", "al rumy", "rumy123", "rumy@admin.com")
+
+
+for see - SELECT * FROM users;
